@@ -34,31 +34,31 @@ inconclusive sort/filter probe — never counted against a bridge). Per-check re
 | `mangakakalot` | ⚠ (5✓ 4⚠ 1✗) | 5/5 | — | flaky (tolerated): search is challenged by Cloudflare bot scoring |
 | `manganato` | ⚠ (8✓ 4⚠ 0✗) | 5/5 | 33 KB (289×415) | search is challenged by Cloudflare bot scoring |
 | `mangabat` | ✓ (13✓ 0⚠ 0✗ 2⊘) | 5/5 | 33 KB (289×415) | search is challenged by Cloudflare bot scoring |
-| `asurascans` | ✓ (14✓ 0⚠ 0✗) | 4/5 | 218 KB (986×1428) | — |
+| `asurascans` | ✓ (14✓ 0⚠ 0✗) | 4/5 | 221 KB (1019×1459) | — |
 | `olympus` | ⚠ (4✓ 5⚠ 0✗) | 5/5 | — | — |
-| `manhwaweb` | ✗ (13✓ 1⚠ 1✗) | 4/5 | 253 KB (1036×1361) | — |
-| `mangak` | ✓ (13✓ 0⚠ 0✗ 1⊘) | 4/5 | 12 KB (198×248) | — |
+| `manhwaweb` | ✗ (13✓ 1⚠ 1✗) | 4/5 | 205 KB (1017×1386) | — |
+| `mangak` | ✓ (13✓ 0⚠ 0✗ 1⊘) | 4/5 | 12 KB (202×249) | — |
 | `toonilyme` | ✓ (13✓ 0⚠ 0✗ 1⊘) | 4/5 | 14 KB (206×300) | — |
 | `mangataro` | ⚠ (10✓ 1⚠ 0✗ 2⊘) | 4/4 | 615 KB (1164×1515) | — |
-| `roliascan` | ✓ (14✓ 0⚠ 0✗) | 4/4 | 540 KB (790×1139) | — |
-| `kingofshojo` | ⚠ (13✓ 1⚠ 0✗ 1⊘) | 4/4 | 120 KB (600×1000) | — |
+| `roliascan` | ✓ (14✓ 0⚠ 0✗) | 4/4 | 447 KB (897×1258) | — |
+| `kingofshojo` | ⚠ (13✓ 1⚠ 0✗ 1⊘) | 4/4 | 124 KB (600×1000) | — |
 | `flamecomics` | ⚠ (2✓ 4⚠ 0✗) | 3/3 | — | — |
 | `mangaball` | ⚠ (5✓ 5⚠ 0✗) | 5/6 | — | — |
 | `dynasty` | ⚠ (12✓ 3⚠ 0✗) | 3/3 | — | — |
-| `webtoons` | ✓ (13✓ 0⚠ 0✗) | 4/5 | 143 KB (480×623) | — |
+| `webtoons` | ✓ (13✓ 0⚠ 0✗) | 4/5 | 81 KB (480×623) | — |
 | `zonatmo` | ⚠ (4✓ 5⚠ 0✗) | 4/5 | — | — |
 | `batcave` | ⚠ (4✓ 5⚠ 0✗) | 4/4 | — | DLE Guard wants a browser check first |
 | `kagane` | ⚠ (5✓ 5⚠ 0✗) | 5/6 | — | Cloudflare check needs a browser |
 | `onisaga` | ⚠ (5✓ 5⚠ 0✗) | 5/6 | — | Cloudflare check needs a browser |
-| `mangadot` | ✓ (15✓ 0⚠ 0✗) | 5/6 | 128 KB (696×999) | Cloudflare check needs a browser |
+| `mangadot` | ✓ (15✓ 0⚠ 0✗) | 5/6 | 151 KB (820×1176) | Cloudflare check needs a browser |
 | `lectorxd` | ⚠ (10✓ 3⚠ 0✗ 1⊘) | 4/4 | — | Cloudflare check on series and reader pages needs a browser |
-| `mangaplus` | ✓ (13✓ 0⚠ 0✗) | 4/4 | 32 KB (352×528) | — |
+| `mangaplus` | ✓ (13✓ 0⚠ 0✗) | 4/4 | 26 KB (352×528) | — |
 | `toonkotsu` | ⚠ (4✓ 5⚠ 0✗) | 4/5 | — | Cloudflare challenges the Bun/Node TLS fingerprint |
 | `mangago` | ⚠ (5✓ 5⚠ 0✗) | 5/6 | — | Cloudflare challenges the Bun/Node TLS fingerprint |
 | `mangafire` | ⚠ (5✓ 5⚠ 0✗) | 5/6 | — | — |
 | `cubari` | ⚠ (6✓ 1⚠ 0✗) | 1/1 | 30 KB (400×600) | — |
 
-_Updated 2026-12-18 by the nightly live audit ([`audit.ts`](audit.ts))._
+_Updated 2026-12-19 by the nightly live audit ([`audit.ts`](audit.ts))._
 <!-- BRIDGE-STATUS:END -->
 
 ## Develop

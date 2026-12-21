@@ -121,7 +121,7 @@ class ManhwaWebBridge extends BridgeBase {
   readonly info: BridgeInfo = {
     id: "pos5drow.manhwaweb",
     name: "ManhwaWeb",
-    version: "0.1.6",
+    version: "0.1.7",
     contractVersion: "2.1.0",
     languages: ["es"],
     nsfw: false,

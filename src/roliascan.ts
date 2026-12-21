@@ -4,7 +4,7 @@ import { mangaTaro } from "./engines/mangataro";
 export default mangaTaro({
   id: "pos5drow.roliascan",
   name: "Rolia Scan",
-  version: "0.1.4",
+  version: "0.1.5",
   base: "https://roliascan.com",
   imageHosts: ["roliascan.org"],
   apiPagesPerPage: 5,

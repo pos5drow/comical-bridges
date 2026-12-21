@@ -94,7 +94,7 @@ class ZonaTmoBridge extends BridgeBase {
   readonly info: BridgeInfo = {
     id: "pos5drow.zonatmo",
     name: "ZonaTMO",
-    version: "0.1.6",
+    version: "0.1.7",
     contractVersion: "2.1.0",
     languages: ["es"],
     nsfw: false,

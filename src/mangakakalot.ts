@@ -5,7 +5,7 @@ import { bridgeIcon } from "./core/icon";
 export default mangaBox({
   id: "pos5drow.mangakakalot",
   name: "Mangakakalot",
-  version: "0.1.6",
+  version: "0.1.7",
   mirrors: ["https://www.kakamanga.com", "https://www.mangakakalove.com"],
   otherHosts: ["https://www.mangakakalot.gg"],
   iconUrl: bridgeIcon("mangakakalot"),

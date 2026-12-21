@@ -81,7 +81,7 @@ class WebtoonsBridge extends BridgeBase {
   readonly info: BridgeInfo = {
     id: "pos5drow.webtoons",
     name: "WEBTOON",
-    version: "0.1.3",
+    version: "0.1.4",
     contractVersion: "2.1.0",
     languages: ["en", "es", "fr", "de", "id", "th", "zh-Hant"],
     nsfw: false,

@@ -112,7 +112,7 @@ class WeebCentralBridge extends BridgeBase {
   readonly info: BridgeInfo = {
     id: "pos5drow.weebcentral",
     name: "Weeb Central",
-    version: "0.3.6",
+    version: "0.3.7",
     contractVersion: "2.1.0",
     languages: ["en"],
     nsfw: false,

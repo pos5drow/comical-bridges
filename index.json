@@ -1,12 +1,12 @@
 {
   "registryVersion": "1",
-  "updated": "2026-11-18T11:19:57.388Z",
+  "updated": "2026-12-21T14:29:04.274Z",
   "bridges": [
     {
       "id": "pos5drow.asurascans",
       "name": "Asura Scans",
-      "version": "0.1.5",
-      "contractVersion": "2.1.0",
+      "version": "0.1.6",
+      "contractVersion": "2.2.0",
       "languages": [
         "en"
       ],
@@ -18,8 +18,8 @@
         "sort",
         "related-series"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.asurascans/0.1.5/bridge.js",
-      "sha256": "3ecad28fcaee7be28a77292882ae03d5949b9b8f9eaaac4feff8ef6edb839fa4",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.asurascans/0.1.6/bridge.js",
+      "sha256": "6c475107daa18f2806d8e9d09c729f40c5aaf31281c94fc2326be955b62c2ca1",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/asurascans.png",
       "ratings": true,
       "assetRateLimit": {
@@ -30,19 +30,17 @@
         "hosts": [
           "asurascans.com"
         ],
-        "process": {
-          "layout": true
-        }
+        "process": {}
       },
       "linkHosts": [
         "asurascans.com"
       ],
-      "signature": "QSm3fyMi_0q5kRmbrJC_DaRYMDKnTK1I8WTsedWWNCiqwdbSPuvMfZGOJ-HKgaswvHRbFk4pKO_ctMy0RQSaAA"
+      "signature": "gENxUXy8Xy5EmNGS47RGuLqdnlPaW8NkOHEtCtJO4jfF9tOtFSB1JI7gnuaRfKRYfeZX3hpGW_IRjK4enzShBw"
     },
     {
       "id": "pos5drow.atsumaru",
       "name": "Atsumaru",
-      "version": "0.4.9",
+      "version": "0.4.10",
       "contractVersion": "2.1.0",
       "languages": [
         "en"
@@ -57,8 +55,8 @@
         "favorites",
         "exclude-tags"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.atsumaru/0.4.9/bridge.js",
-      "sha256": "eeef0ffa663062b6379f1f49d3c8b476851cacb3e9444e82b519bdf707ec38ba",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.atsumaru/0.4.10/bridge.js",
+      "sha256": "b078b17671413ef3d4da4fccfcce12a529f4c56f955de5e3337fdce90a3510c5",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/atsumaru.png",
       "ratings": true,
       "assetRateLimit": {
@@ -68,12 +66,12 @@
       "linkHosts": [
         "atsu.moe"
       ],
-      "signature": "nJcpZEKmYRBfy5GFLGFkmcP_rzSktc-DTt218mVpV-1GHMejHH_cHZN1-iISPxjWcyrWojZxMuT1HyIQMgbpBg"
+      "signature": "505yFQZtyBTejZf03pLO4xkKUaKLsGJIES2KJPVQ_XPdL8miJ5AgOdWuPQkwNg1NZYzDP435E9Q8U-BDIVVDDw"
     },
     {
       "id": "pos5drow.batcave",
       "name": "BatCave",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "contractVersion": "2.1.0",
       "languages": [
         "en"
@@ -85,8 +83,8 @@
         "filters",
         "sort"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.batcave/0.1.4/bridge.js",
-      "sha256": "90c47142841c9e6bc35217afdad55a7dfa836278c41e7a47c3976d067268a953",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.batcave/0.1.5/bridge.js",
+      "sha256": "e72f34c4c3fa9d8b118dffd4d5530701559676158f064f6e8be5acebc1ef427c",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/batcave.png",
       "cardSubtitles": true,
       "assetRateLimit": {
@@ -104,12 +102,12 @@
       "linkHosts": [
         "batcave.biz"
       ],
-      "signature": "by2JVOO1fvP9AKL3ZEz6aTQOgXySwhJxkIW37iNpTHi2m91jMKLb9SdCRg83ug8T37Vh7ELvNbL8T0t4LZnaBQ"
+      "signature": "iJs0ZC3iHrITEN8dEPGhBq_Fis1IsjxzLZVhnfz2Wmv0n3-zOB1Q1JGlWCBIR46t9gm9Da8IPzq5nNxeIFl-Dw"
     },
     {
       "id": "pos5drow.cubari",
       "name": "Cubari",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "contractVersion": "2.1.0",
       "languages": [
         "en"
@@ -118,8 +116,8 @@
       "capabilities": [
         "search"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.cubari/0.1.4/bridge.js",
-      "sha256": "80a28fe215ce551af26b97f394871a513114e9de4c3047c46ce2c7443df77761",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.cubari/0.1.5/bridge.js",
+      "sha256": "b33d12b8b0c8fbbc0ff216d514b97bb9c14fd551d95ab307a4f77f3991c4a734",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/cubari.png",
       "linkHosts": [
         "cubari.moe",
@@ -128,11 +126,38 @@
         "catbox.moe",
         "githubusercontent.com"
       ],
-      "signature": "PRJIF4E5ov07v_kULT5CsmR-SiJ_vjCOKS8sR4Hol4BTzCuhgYGbOXBqZpne8bM1WQxdfjihUscNwosRzh8jAg"
+      "signature": "GiPxxfVTeC3ESXar38_5wMVy2fBg9U09c5L6aA2aNILl25VLbgEt4z5dJA5kYV6ShSpuHRiSZce00ka5h-2sBg"
     },
     {
       "id": "pos5drow.dynasty",
       "name": "Dynasty Scans",
+      "version": "0.1.6",
+      "contractVersion": "2.1.0",
+      "languages": [
+        "en"
+      ],
+      "nsfw": false,
+      "capabilities": [
+        "lists",
+        "search",
+        "filters"
+      ],
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.dynasty/0.1.6/bridge.js",
+      "sha256": "5d89d22f1d9fa1bffaece535ccfa32d1e493b8c9dddeba257965b49888198a81",
+      "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/dynasty.png",
+      "cardSubtitles": true,
+      "assetRateLimit": {
+        "maxConcurrent": 4,
+        "minIntervalMs": 100
+      },
+      "linkHosts": [
+        "dynasty-scans.com"
+      ],
+      "signature": "Qnur3ZuQJaj93DaJ35Twyh8CTDuPc4KhgsTHL-aSJ0NKeYvR3p4njaTvASj05TtxwKrPfzpQGS2B9Lt9xO0EAw"
+    },
+    {
+      "id": "pos5drow.flamecomics",
+      "name": "Flame Comics",
       "version": "0.1.5",
       "contractVersion": "2.1.0",
       "languages": [
@@ -144,35 +169,8 @@
         "search",
         "filters"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.dynasty/0.1.5/bridge.js",
-      "sha256": "092493a267444385360ebb5a0a5977cb9aa02aa303645cb8b09a138df7f8f165",
-      "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/dynasty.png",
-      "cardSubtitles": true,
-      "assetRateLimit": {
-        "maxConcurrent": 4,
-        "minIntervalMs": 100
-      },
-      "linkHosts": [
-        "dynasty-scans.com"
-      ],
-      "signature": "2JWXIOweWYBe1xjGrbFbfg_3enxuCrAEHarUg5QgpZFpkWLFKly3xyOovhmj5-KUptDFXCpxuMGE18cchcnmAA"
-    },
-    {
-      "id": "pos5drow.flamecomics",
-      "name": "Flame Comics",
-      "version": "0.1.4",
-      "contractVersion": "2.1.0",
-      "languages": [
-        "en"
-      ],
-      "nsfw": false,
-      "capabilities": [
-        "lists",
-        "search",
-        "filters"
-      ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.flamecomics/0.1.4/bridge.js",
-      "sha256": "480c7a020b477960eabf83aa65069ff49e159cd56ea6f5ccfe4470eb75cba0ac",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.flamecomics/0.1.5/bridge.js",
+      "sha256": "e0b711088b03f10b3c4e6bb3fa595c5886ec6f9ca7a163dad97912b1f44bcd17",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/flamecomics.png",
       "assetRateLimit": {
         "maxConcurrent": 4,
@@ -181,12 +179,12 @@
       "linkHosts": [
         "flamecomics.xyz"
       ],
-      "signature": "_SdcdmbDNLdkHds35GBCZZNEB2JZCh4sNAx9ogQ_1tEUgSszOx9wXa1k3Eq6-1U_XdIrTK4vj2cGUhXPEm7ZAw"
+      "signature": "0qBA0yrpdloMrrrYrViBCtaCFD3UP7Y1ROtXjxf7o0wvEwKZGD8a7OR-gCNdZMy0-uKtxAWOKKciTH7Ht_fLAQ"
     },
     {
       "id": "pos5drow.kagane",
       "name": "Kagane",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "contractVersion": "2.1.0",
       "languages": [
         "en"
@@ -200,8 +198,8 @@
         "settings",
         "content-rating"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.kagane/0.1.3/bridge.js",
-      "sha256": "c1323d912876b5c14f7fe1ce278c938fcafc8a4f95dbc3c6f45014d865832fa4",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.kagane/0.1.4/bridge.js",
+      "sha256": "3ffb5b0b0883618a155a41312e1ddecdb7c5a840b9a28aef11356b256eb85514",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/kagane.png",
       "cardSubtitles": true,
       "assetRateLimit": {
@@ -226,12 +224,12 @@
         "kagane.cx",
         "kagane.net"
       ],
-      "signature": "ZkPEv4ehYm_raxn-MZardYwjmXGv07AjZW5j0stXjl3dEXdPPbq0aVwxruh9yAPxAs3NCbzmNzYMnjBmSa8bDg"
+      "signature": "PK7sTEHEa457_FxA53uv9i-aO8rJeLZVpgHlD2XT_bbwCRVZaYyZJVlWL-1gDDlCkII6LTqd8349ypBig1ehDQ"
     },
     {
       "id": "pos5drow.kingofshojo",
       "name": "King of Shojo",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "contractVersion": "2.1.0",
       "languages": [
         "en"
@@ -243,8 +241,8 @@
         "filters",
         "sort"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.kingofshojo/0.1.5/bridge.js",
-      "sha256": "ff5df17be1cfc9c978142de3832ba9c9ce9d9c236153752868508e0540cacf44",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.kingofshojo/0.1.6/bridge.js",
+      "sha256": "cce3dfbdd3a02c18a6efcac8d8b87d1c64caba63f7c3ab96ec43f6282ede87bc",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/kingofshojo.png",
       "cardSubtitles": true,
       "assetRateLimit": {
@@ -254,12 +252,12 @@
       "linkHosts": [
         "kingofshojo.com"
       ],
-      "signature": "KLPuJheGnD5mARZ1JO-wAJsSsXvsu9Hunsgum9YKb-NYebyRExY5JRbowSHYAzUTqhVMjaeP_e63iq6-DINwDQ"
+      "signature": "mxw_JDO6w5qNGYs52v7z4h1BCoETj-09Ri6ISZhx0eMDGmJVxnpsMjWae_bT1MjKaLxd61pI52c5IFmaAHQdDA"
     },
     {
       "id": "pos5drow.lectorxd",
       "name": "LectorXD",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "contractVersion": "2.1.0",
       "languages": [
         "es"
@@ -271,8 +269,8 @@
         "filters",
         "sort"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.lectorxd/0.1.3/bridge.js",
-      "sha256": "e80ecc41dba478226b8afb3980793a4808c757f191a9a2068ed353b8b78e2010",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.lectorxd/0.1.4/bridge.js",
+      "sha256": "c4b8d07f28542c314783f1c11ea8b3de8d6cf114bff0f846286cdb03db8b3cdb",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/lectorxd.png",
       "cardSubtitles": true,
       "assetRateLimit": {
@@ -282,12 +280,12 @@
       "linkHosts": [
         "lectorxd.com"
       ],
-      "signature": "w0RJPIPrFIBv2JUHLpGoBoGQYFqL0Z__IlvGYgZoEJ6kasbyOMkAQlsUxXek6C4JusaTlb8Vg0gqB46cQ1IuAQ"
+      "signature": "yDykgZeIfgyWbteMawQtlfZZtFmkpa6deFjz43iHN1T60hdO2smVfl9x18AIrrkEAV15t45_ATgY-z0Ai9p1AA"
     },
     {
       "id": "pos5drow.mangaball",
       "name": "Manga Ball",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "contractVersion": "2.1.0",
       "languages": [
         "en",
@@ -316,8 +314,8 @@
         "settings",
         "content-rating"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangaball/0.1.4/bridge.js",
-      "sha256": "674845b6a8bf22ea0812e0ff1b45bdc71ecdb5beadbe179ad2ef03cc86a76de5",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangaball/0.1.5/bridge.js",
+      "sha256": "c0aafb8da6e7fa5336435c29ebcd0e7bd69a27a3e91a400ec23e81ce935edf96",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/mangaball.png",
       "ratings": true,
       "assetRateLimit": {
@@ -340,12 +338,12 @@
         "mangaball.com",
         "mangaball.net"
       ],
-      "signature": "2QKKHbf4Jk7qqhG76UpjLEYvI2Zu1N0Py-KANiL5czGxb-znHeuFbXtnlIFL96SViCv54ursG_kU83dygRH-AQ"
+      "signature": "u-w7cVpZECp1-QZRmtsXd7DnhgBGZxT7dqLiCvFIDXQYiHkMPme7JZ-av_P0B60r_yDCb-RXuNab6QXdbHTgBg"
     },
     {
       "id": "pos5drow.mangabat",
       "name": "Mangabat",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "contractVersion": "2.1.0",
       "languages": [
         "en"
@@ -358,8 +356,8 @@
         "sort",
         "settings"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangabat/0.1.6/bridge.js",
-      "sha256": "d9313d182729a3ed1beae3edf3b466732689c5551b73fd474e0e1afaacea42b4",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangabat/0.1.7/bridge.js",
+      "sha256": "f502c375d95990578788ff1ad779b471ee7c9076d0ebeedcfdfd0bb9fca4dcd7",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/mangabat.png",
       "cardSubtitles": true,
       "ratings": true,
@@ -379,12 +377,12 @@
       "linkHosts": [
         "mangabats.com"
       ],
-      "signature": "sHoDYkbhPhFAFwGsbe3ZbglHYY_3OKKI0WbJzb-SfQgF272DPjA0nd3fqe3KDUHGBO9q31qKuweddNWVplkYDw"
+      "signature": "EvtCwM1JNEOvcrr7B159Wly-FtrNwacwt3Ge0qJOXZ7Ia8jAqTBpsU1t4q9vFaJB3GXidxhvYLmM_AyIIOiABA"
     },
     {
       "id": "pos5drow.mangadex",
       "name": "MangaDex",
-      "version": "0.4.6",
+      "version": "0.4.7",
       "contractVersion": "2.1.0",
       "languages": [
         "en"
@@ -395,8 +393,8 @@
         "search",
         "filters"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangadex/0.4.6/bridge.js",
-      "sha256": "2794d70e47808e524b93eb4a87e148d64efd842148455e157315b85967efee87",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangadex/0.4.7/bridge.js",
+      "sha256": "a959df40b8b2d09eb40cd57fb076117797bfbfa2e07139bbfb0285b1efacb909",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/mangadex.png",
       "assetRateLimit": {
         "maxConcurrent": 3,
@@ -414,12 +412,12 @@
       "linkHosts": [
         "mangadex.org"
       ],
-      "signature": "WWbDRm3a1mKKi9-vW8l9zm0fnpXkBsDLY61YstkjTzwv08jvhpkYAm_c9ukLMhn_eLfmbSRoDplXNcw_EsWdDA"
+      "signature": "buX5fYfeGnLgIeG_ObWAt7PelqgIfhg8Zy6j4Pd77skGyJuxZ4xgPbIB4aacMA50r7TKWg0Yo1Hvq0t_hvV8BQ"
     },
     {
       "id": "pos5drow.mangadot",
       "name": "MangaDot",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "contractVersion": "2.1.0",
       "languages": [
         "en",
@@ -449,8 +447,8 @@
         "settings",
         "content-rating"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangadot/0.1.1/bridge.js",
-      "sha256": "46df09e2217efb995fc99f683438d9854a9ca5d9bf03e6deb5560b47afa91075",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangadot/0.1.2/bridge.js",
+      "sha256": "9625164d6b0095492e5cac3f69e6adf05bd4845614f029cd1cca993720da73a3",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/mangadot.png",
       "cardSubtitles": true,
       "ratings": true,
@@ -469,12 +467,12 @@
       "linkHosts": [
         "mangadot.net"
       ],
-      "signature": "RCiTul-F5yqjzTNFqioESVdynL4jatbB5QkUkaH2bs6QfyV1DEzBPXyeRaq3GSoa77vuzZXoZxRowiiSnetGAA"
+      "signature": "mtixzdleqbFui9TG4ObIofzHd0WhEVW202SgzUd8EeZ8uHtVQcDTlwmJtANpkOLtBZyD7TXqi-UTkWj5HMggAg"
     },
     {
       "id": "pos5drow.mangafire",
       "name": "MangaFire",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "contractVersion": "2.1.0",
       "languages": [
         "en",
@@ -494,8 +492,8 @@
         "settings",
         "content-rating"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangafire/0.1.6/bridge.js",
-      "sha256": "bd5750fc2d813961f3f0a7dc69d466bcd390c6e4057875f92da9663d131a2af1",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangafire/0.1.7/bridge.js",
+      "sha256": "06fca75914ccf569be10b094a662cb24fcdc058a9901e1864fb5486c94ace671",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/mangafire.png",
       "cardSubtitles": true,
       "assetRateLimit": {
@@ -513,13 +511,13 @@
       "linkHosts": [
         "mangafire.to"
       ],
-      "signature": "Au3f2kLdJA7H-remqr1BxqsHr-UvATd0kC2HvaxMZcIiUsGc40ku_GlmSCsB16y4GDQiOcdFAFwEh3L1JZsyAw"
+      "signature": "o3BHAi4BZlG8b-pbpFihgQtYUz0FlLltdXSjtdyNky68in-gL0D1pXM6xpni1Lr5pBRETfcBvVAv7kgo5oLkCA"
     },
     {
       "id": "pos5drow.mangago",
       "name": "Mangago",
-      "version": "0.1.6",
-      "contractVersion": "2.1.0",
+      "version": "0.1.7",
+      "contractVersion": "2.2.0",
       "languages": [
         "en"
       ],
@@ -532,8 +530,8 @@
         "settings",
         "content-rating"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangago/0.1.6/bridge.js",
-      "sha256": "2c850d3fb2ae06e362fe34d36334c91ee9d96f692b48ca4078897947af2a6f6f",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangago/0.1.7/bridge.js",
+      "sha256": "1877b211364fdd71e95943b6b89bcaa9a5b5b36375fdc54bd07aef5772f4b391",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/mangago.png",
       "assetRateLimit": {
         "maxConcurrent": 4,
@@ -543,19 +541,17 @@
         "hosts": [
           "mangapicgallery.com"
         ],
-        "process": {
-          "layout": true
-        }
+        "process": {}
       },
       "linkHosts": [
         "mangago.me"
       ],
-      "signature": "1VfVHri3oUMWk_esPHehmCqmL8w2go9xoppBf-isC2mCmO1GYQJk78vHAgAg7ebVz9kKmc7rYu2LOhgLJyNcAw"
+      "signature": "G14z7Uikcgmmjmtb0lGNtLKqisaPojP3RFZKWksL3w89jzJTCfroBY-6AbL2J2cHYsogNw6HmROZ4nKV8kNLAg"
     },
     {
       "id": "pos5drow.mangak",
       "name": "MangaK",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "contractVersion": "2.1.0",
       "languages": [
         "en"
@@ -568,8 +564,8 @@
         "sort",
         "content-rating"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangak/0.1.5/bridge.js",
-      "sha256": "76487a9567354577525ec75697c562a18575420d11d04019fd3abf684718d4f5",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangak/0.1.6/bridge.js",
+      "sha256": "42283c71191850fadf0d9e1652f4d7aaf434f6988d9b30f854c6340afb372866",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/mangak.png",
       "ratings": true,
       "assetRateLimit": {
@@ -615,12 +611,12 @@
       "linkHosts": [
         "mangak.io"
       ],
-      "signature": "FCKd4-Be0Xsf9JfP1KL4sVGZYZNAIMeJxmGxvSWCTGbWc0AwIbLxdfMF6KZyU66kMk-nhihxfPc9CCGlVCyQAQ"
+      "signature": "8tkZejaYDDuQOyLbv0D7W2pgkmNAJsppL8sw6tlNAg6XGUFMfkn0b1MRoehA_YzWHrbA4vlGxMzmFAUjjEw5Bw"
     },
     {
       "id": "pos5drow.mangakakalot",
       "name": "Mangakakalot",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "contractVersion": "2.1.0",
       "languages": [
         "en"
@@ -633,8 +629,8 @@
         "sort",
         "settings"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangakakalot/0.1.6/bridge.js",
-      "sha256": "64c46e89d4dac37d0486f02a15e2c4c4ee0578b4820772f59bf8a4a785d77245",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangakakalot/0.1.7/bridge.js",
+      "sha256": "1d769029c31dde3ca7ff5b618f2a702331f8e0cdcf1f8591b8139b986c5ad4a7",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/mangakakalot.png",
       "cardSubtitles": true,
       "ratings": true,
@@ -658,12 +654,12 @@
         "mangakakalove.com",
         "mangakakalot.gg"
       ],
-      "signature": "qzpZFb3EVlfM4LQc2cyhBU7KDKs26U-dIX9YN5wnxi1EEGFybhKUVQqAPU57AOf1FzAbte7klGLqyqUXdRNdAQ"
+      "signature": "Lj5eaaAh8LHhsqxIudWGC_Vbhg-_fEm2KG7wBtTVLAWK-FC9Le35i-E0RIhJyEkJ_sISJBWyw2cuI3Wccc_xCA"
     },
     {
       "id": "pos5drow.manganato",
       "name": "Manganato",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "contractVersion": "2.1.0",
       "languages": [
         "en"
@@ -676,8 +672,8 @@
         "sort",
         "settings"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.manganato/0.1.6/bridge.js",
-      "sha256": "71030bf05a8e591ea9ee59f3fbcfe8a322621b62cdec960b8dec193cd44b6d0e",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.manganato/0.1.7/bridge.js",
+      "sha256": "3b025624c26f2b2fba4e0e9912b7a6ffaab8cf0d0b771b5d39615aeb3fa5a6d9",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/manganato.png",
       "cardSubtitles": true,
       "ratings": true,
@@ -703,13 +699,13 @@
         "nelomanga.net",
         "manganami.com"
       ],
-      "signature": "RubsYNHZ-uXus-nUWhnCCC2NWK-yiZzt6rWdtXreS4kiAzuJRpe3ULpClBbpUbxwyvsynaxfOamE53W5JTO_Cw"
+      "signature": "wCl8nZVKZoMOAtahyvMDXfVYcBxNcM5N5yeZ-l5BQk6QwrCcOLreNOis618-iQOkKkeN2rMT-NHezEoxu7sfCQ"
     },
     {
       "id": "pos5drow.mangaplus",
       "name": "MANGA Plus",
-      "version": "0.1.5",
-      "contractVersion": "2.1.0",
+      "version": "0.1.6",
+      "contractVersion": "2.2.0",
       "languages": [
         "en",
         "es",
@@ -728,8 +724,8 @@
         "filters",
         "settings"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangaplus/0.1.5/bridge.js",
-      "sha256": "118a3e1b8029b3fe5e0003742b6502bb24ebb1c376299ba8f51dd5ac3c959d5f",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangaplus/0.1.6/bridge.js",
+      "sha256": "d4cfcc22c9ceb02b47902f07fbebcaf088cff5d934d936e2a16d4265e58e33cc",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/mangaplus.png",
       "cardSubtitles": true,
       "assetRateLimit": {
@@ -750,12 +746,12 @@
       "linkHosts": [
         "mangaplus.shueisha.co.jp"
       ],
-      "signature": "nA9BuOoLco7N0Ap4ZWzIVOEZZiWNkL5zeHSeMVEr52PNjJubtjN-C-YwT6DkyLH759jREhujmgL1SqSI1gp0DA"
+      "signature": "VGsIalOZJozVLpxtHqNeIzH3on4zRV85Ynm_RVL6bH40i_KkeTi3HnwRb84_vE7GIZeA2196H2ZGM9gb8UZYDw"
     },
     {
       "id": "pos5drow.mangataro",
       "name": "MangaTaro",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "contractVersion": "2.1.0",
       "languages": [
         "en"
@@ -767,8 +763,8 @@
         "filters",
         "sort"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangataro/0.1.4/bridge.js",
-      "sha256": "657fa4028d4ba57d355f4d5883c2eef3d8ec0f65f43ce25c43d43c95aff10594",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.mangataro/0.1.5/bridge.js",
+      "sha256": "b8163b7e8d7af786816d40a99c696a97862af64d9ec32605fd8acede1b100df3",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/mangataro.png",
       "assetRateLimit": {
         "maxConcurrent": 4,
@@ -777,12 +773,12 @@
       "linkHosts": [
         "mangataro.org"
       ],
-      "signature": "8kWV_vwtbbHpLs3hu4i14ev4OtnLVSkc22FxQhF1hcl5GGuKd_k2gK7pPINL32eb3ZpBkJs4aQrXqi05ZejlBQ"
+      "signature": "OadeygPXklf5UvlejljvovN1SpXrZHqjVNSgsebEtDbHCFO2Gy23MCgU5ZmKSbBhJq_eVD72fE266QH-0CKBAg"
     },
     {
       "id": "pos5drow.manhwaweb",
       "name": "ManhwaWeb",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "contractVersion": "2.1.0",
       "languages": [
         "es"
@@ -795,8 +791,8 @@
         "sort",
         "content-rating"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.manhwaweb/0.1.6/bridge.js",
-      "sha256": "e8a4fb2c3d43b1a97c7082b23da9f03dfd5917ab1f183fb3a910ca9c0df6bf0e",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.manhwaweb/0.1.7/bridge.js",
+      "sha256": "5f4fe5c158a458cb1033377f3032183acafe9b9372daa9caaa08535d40ed7f43",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/manhwaweb.png",
       "cardSubtitles": true,
       "assetRateLimit": {
@@ -815,12 +811,12 @@
       "linkHosts": [
         "manhwaweb.com"
       ],
-      "signature": "zMpl1AuV_gkSEqMwkdpfizgR9RRBzagbGVHjRUM54qHeO2UNRSXDMenDHDyzFKHLt2zKkDFas4K0Oxp_hQpIAw"
+      "signature": "1nGBDL-69CFDBGaIB626n3NOA4tqED3lKkUFl4MWLlM1hl87ddQJx4NeoJlmTxoGwHcOn8xtTUk7F-CuTalwCg"
     },
     {
       "id": "pos5drow.olympus",
       "name": "Olympus Scanlation",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "contractVersion": "2.1.0",
       "languages": [
         "es"
@@ -833,8 +829,8 @@
         "sort",
         "settings"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.olympus/0.1.5/bridge.js",
-      "sha256": "754fef0f187d8d1adff466cf770f971893565777ee03a2cb5f651b2a03898b59",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.olympus/0.1.6/bridge.js",
+      "sha256": "43309ea7e2bc0b5a232eed52421c6e54eee6868ffb2a42bb8880cda5cc4def8e",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/olympus.png",
       "assetRateLimit": {
         "maxConcurrent": 4,
@@ -844,12 +840,12 @@
         "olympusxyz.com",
         "olympusbiblioteca.com"
       ],
-      "signature": "JJ1tSVxb_4SrP_pnDP5IfwDUrcSA0fy3VoEwkAjLf02FhC1E7n2x0V09jmqbwe_naZlYZmeJOe3BlcpxXXaDDw"
+      "signature": "jCBaB831PWZe0GxaXvENBaywMiYcMHzETCgNVp9347pIe7YNwquy1ZTe6cabsI3V3Ju8yrWCrNfGuVTuuVeMDQ"
     },
     {
       "id": "pos5drow.onisaga",
       "name": "OniSaga",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "contractVersion": "2.1.0",
       "languages": [
         "en",
@@ -866,8 +862,8 @@
         "settings",
         "content-rating"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.onisaga/0.1.3/bridge.js",
-      "sha256": "45950c806687753258776351670ba373454a894696978a0c7e9b267898d8e0e6",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.onisaga/0.1.4/bridge.js",
+      "sha256": "602c1e592902bb31f83ffebd4001dddce350cdc22a16a258273b13d89c3ae4dd",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/onisaga.png",
       "cardSubtitles": true,
       "assetRateLimit": {
@@ -885,12 +881,12 @@
       "linkHosts": [
         "onisaga.com"
       ],
-      "signature": "aRs_DyYEaBd27DmRjXRMBNMXZ4Kdn0WgroSmWUg1FMJM-WPTBFacvwIvo_GhtDfd9uKr698WGk_QXuh6fVHzDQ"
+      "signature": "Gzo5J10tPNZYNdZenudXRro_YIbVHAB9f1FJmefHyku6m5SWhmEJdw5EXdLPTdQet4F1Ng7nXXK9pnl2q5rjDg"
     },
     {
       "id": "pos5drow.roliascan",
       "name": "Rolia Scan",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "contractVersion": "2.1.0",
       "languages": [
         "en"
@@ -902,8 +898,8 @@
         "filters",
         "sort"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.roliascan/0.1.4/bridge.js",
-      "sha256": "659c33182d8449ebd96f1dae5a3f7a8d27edefe92990e438e580296bcdc54a94",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.roliascan/0.1.5/bridge.js",
+      "sha256": "b069a58232c930611c27ebdaaceb378d7ac2576a744f175536f795961d6e4c88",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/roliascan.png",
       "assetRateLimit": {
         "maxConcurrent": 4,
@@ -912,12 +908,12 @@
       "linkHosts": [
         "roliascan.com"
       ],
-      "signature": "7ICwBfyxI2BcDX5zHM1FgQhAje2GKkTbzp3uqQ549441PIZDlt8rGXlQ0FN40xRW-_Ao-M53kHHQCvWH-HHJBA"
+      "signature": "7PmVoNEwwLZe-y3MrSUmXISfMkhJV9Ylzr2yF7Lo-XNa_7lDhDjw0g0ua8fo30-Pn4jJxVAOxu86cR5JtVaEDQ"
     },
     {
       "id": "pos5drow.toonilyme",
       "name": "Toonily.me",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "contractVersion": "2.1.0",
       "languages": [
         "en"
@@ -930,8 +926,8 @@
         "sort",
         "content-rating"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.toonilyme/0.1.5/bridge.js",
-      "sha256": "90cb7f8f643964a61f263c90c3af0dc60320426e421a956a4e6a7c5c3bfee0f0",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.toonilyme/0.1.6/bridge.js",
+      "sha256": "5a90ee4dfabe234bac846cc65e4036b6f0e1130781ba8e6e73ee9d45a990e408",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/toonilyme.png",
       "ratings": true,
       "assetRateLimit": {
@@ -977,13 +973,13 @@
       "linkHosts": [
         "toontop.io"
       ],
-      "signature": "XOvtCRWzwHY4PejD7iHMfc_o8dMkFEGp4G15jpGl_leePT0H2lL5S-i3eFw8nbaPRf94aBedAR8-musujwZPDQ"
+      "signature": "KmZKDe096r0dDcUTqKQ6gpf89HZyora0VmzB7WXoT3tcrlnYuAZiJO8mG1hlf0tmVjL8XtyHHwlyLMpoJfywAA"
     },
     {
       "id": "pos5drow.toonkotsu",
       "name": "Toonkotsu",
-      "version": "0.1.6",
-      "contractVersion": "2.1.0",
+      "version": "0.1.7",
+      "contractVersion": "2.2.0",
       "languages": [
         "en"
       ],
@@ -995,8 +991,8 @@
         "sort",
         "content-rating"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.toonkotsu/0.1.6/bridge.js",
-      "sha256": "a5f83e2e83e9b1bf13fe18b6a39ea57e6b37617c1e5b47c0bd3150aa2b756821",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.toonkotsu/0.1.7/bridge.js",
+      "sha256": "345aaf7439094b82dc6b73c4617b209ae7a0cc9705da7bef28a668a753824770",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/toonkotsu.png",
       "cardSubtitles": true,
       "assetRateLimit": {
@@ -1014,12 +1010,12 @@
       "linkHosts": [
         "toonkotsu.com"
       ],
-      "signature": "VI9t3e3Vc9IHBDv-uKcm6equAcYSAUvzyHCcFCjmsvry8XDcfl5mJP_JTocadij94T8m3Bb4PTkvPMGeJA6PAw"
+      "signature": "6PRrxcp7mfCN7n1XYM9VfwPcxy56g35LLHprE4Wbm9ZUQNfu31DXN_WyaTvo9sHV7dEn7pr3M_M_ki_dLkfPAA"
     },
     {
       "id": "pos5drow.webtoons",
       "name": "WEBTOON",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "contractVersion": "2.1.0",
       "languages": [
         "en",
@@ -1038,8 +1034,8 @@
         "settings",
         "content-rating"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.webtoons/0.1.3/bridge.js",
-      "sha256": "3aba05b656f0fe95ea4f89e3482af2729707784f73583b8bda62b1b9aab52dc1",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.webtoons/0.1.4/bridge.js",
+      "sha256": "042d502249d92befbd14d7b3ab11d6344a8731ea3786b79fb4ed680c5728eb8a",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/webtoons.png",
       "assetRateLimit": {
         "maxConcurrent": 4,
@@ -1056,12 +1052,12 @@
       "linkHosts": [
         "webtoons.com"
       ],
-      "signature": "_yfpnK-6J36mpiANtlYpAQXXSafiDebhc7l0_UhCoqI1IlHCquAH9WNQhwhTEdofJQG788907SEBVZHu8augCQ"
+      "signature": "qSzcIB_UaP_X61stGGi0RSibqW1Nh8GLZI0MxDwJV7tMkgTxoD9ZnvU8rHHUEqzUopqk9aJZbIZV_KqQa7FwBQ"
     },
     {
       "id": "pos5drow.weebcentral",
       "name": "Weeb Central",
-      "version": "0.3.6",
+      "version": "0.3.7",
       "contractVersion": "2.1.0",
       "languages": [
         "en"
@@ -1073,8 +1069,8 @@
         "filters",
         "sort"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.weebcentral/0.3.6/bridge.js",
-      "sha256": "64b380c764c68a3d02334db1593c176ed4fae69156ce19515284e48cf96c6b00",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.weebcentral/0.3.7/bridge.js",
+      "sha256": "b7522e4a9812591d967609ac56419086423ca68bd8d2ec6c5cc42a95db047970",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/weebcentral.png",
       "assetRateLimit": {
         "maxConcurrent": 3,
@@ -1083,12 +1079,12 @@
       "linkHosts": [
         "weebcentral.com"
       ],
-      "signature": "G5qV5in0IM4JiHd5IMzAuH3L6oMVL5mzqIqxX0ZsaLuhPEUGOejABzY0ZZttjPc-fU0e9VdkTXoH2v1feVy8AA"
+      "signature": "rxAJcI_y8hIxdf-u4-dnrokILkROZtOAZqkrZVHHLtpJ67dWOT60Kn4FwXnsi7ZBv7e3yC2M5b3HDFFW3DIzAg"
     },
     {
       "id": "pos5drow.zonatmo",
       "name": "ZonaTMO",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "contractVersion": "2.1.0",
       "languages": [
         "es"
@@ -1101,8 +1097,8 @@
         "sort",
         "content-rating"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.zonatmo/0.1.6/bridge.js",
-      "sha256": "bea55cb0bc16013586526e98a288b2ccf1d6bef54cc54c3707658dbc075f7798",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/bridges/pos5drow.zonatmo/0.1.7/bridge.js",
+      "sha256": "8bd68281964b6f722f8c3d0b8e35aab80d9b5ca1dc2d462afa6bfdab5400d1be",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges/main/icons/zonatmo.png",
       "cardSubtitles": true,
       "assetRateLimit": {
@@ -1112,7 +1108,7 @@
       "linkHosts": [
         "zonatmo.org"
       ],
-      "signature": "jftxxu1bqKDLQ9Uzi7IsM_Fu0V6Y6zwmAgn3IAOjlAd5loAeZSzaunbwZULoKoFYfT-h5JnBvgn4vJU6opxQBA"
+      "signature": "srQ3YbrTN_xjD4Ev-agPMLVhlPDMs70mzWAl0um-qUXp7gpkiWzce1sJ4pYreQCzwqGIeYiU4eJH6R7_yQMyBQ"
     }
   ],
   "publicKey": "_w_wfsGg94fRKmD6kq4mIHQYReFo7qPcZ9IMwhy0L24",

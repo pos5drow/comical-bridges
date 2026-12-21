@@ -1,9 +1,10 @@
 /**
  * Toonkotsu against responses captured from its API (Nov 2026, trimmed; chapters 229 and 228 are
  * synthetic, to cover partial uploads): browse, latest (once per series), search parameters,
- * details, the one-per-group chapter list, encrypted pages and their AES-CTR transform, and links.
+ * details, the one-per-group chapter list, encrypted pages and their decryption, and links.
  */
 import { describe, expect, test } from "bun:test";
+import { createCipheriv } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { HostCapabilities, HttpRequest, HttpResponse } from "@comical/contract";
@@ -98,14 +99,26 @@ describe("details, chapters, pages", () => {
     expect(chapters[0]).toMatchObject({ name: "Chapter 232", publishedAt: 1774365736903 });
   });
 
-  test("pages carry their key and nonce; the decoder pads the nonce into the counter", async () => {
+  test("pages carry their key and nonce; the hook decrypts with the nonce padded into the counter", async () => {
     const bridge = toonkotsu(host().caps);
     const pages = await bridge.getChapterPages!("vz5r6i", "1897633");
     expect(pages).toHaveLength(3);
     expect(pages[0]!.imageUrl).toBe("https://toonkotsu.com/cdn/e/2pIgOEeohhj71YGdK5_q6cY7B_StnHNCh8KnaECYU7I.bin");
-    const t = await bridge.decodePageImage!({ url: pages[0]!.imageUrl, headers: {}, context: pages[0]!.process!.context! });
-    expect(t).toEqual([{ kind: "aes-ctr", key: "4i+3GInSL/thR/inSMcUSa5snd8rUgOfHvKyCzuvgAk=", counter: "rXjVa0NwAaoAAAAAAAAAAA==" }]);
-    expect(await bridge.decodePageImage!({ url: "x", headers: {}, context: { k: "short", n: "x" } })).toBeNull();
+
+    // The first page's key, and its 8-byte nonce followed by zeros, as a reference cipher takes them.
+    const key = Buffer.from("4i+3GInSL/thR/inSMcUSa5snd8rUgOfHvKyCzuvgAk=", "base64");
+    const counter = Buffer.from("rXjVa0NwAaoAAAAAAAAAAA==", "base64");
+    const image = Uint8Array.from({ length: 1000 }, (_, i) => (i * 13 + 5) & 0xff);
+    const cipher = createCipheriv("aes-256-ctr", key, counter);
+    const served = new Uint8Array(Buffer.concat([cipher.update(image), cipher.final()]));
+
+    const context = pages[0]!.process!.context!;
+    const out = await bridge.processPageImage!({ url: pages[0]!.imageUrl, headers: {}, context, bytes: served });
+    expect(Array.from(out!.bytes!)).toEqual(Array.from(image));
+    expect(out!.layout).toBeUndefined();
+    // A key of no AES size, or no bytes: the page is shown as it came.
+    expect(await bridge.processPageImage!({ url: "x", headers: {}, context: { k: "short", n: "x" }, bytes: served })).toBeNull();
+    expect(await bridge.processPageImage!({ url: "x", headers: {}, context })).toBeNull();
   });
 
   test("the site's human check becomes a clear message", async () => {

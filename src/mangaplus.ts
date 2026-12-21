@@ -13,8 +13,8 @@
  *
  * Page images need the chapter's view token as a `Plus-Vw-Token` header and are XOR'd with a key
  * per page. The token rides in the image URL's fragment (`#vw=…`) and `interceptImageRequest`
- * moves it into the header; the key rides in `Page.process.context` and `decodePageImage` hands
- * the host an `xor` transform. Covers need neither and load directly.
+ * moves it into the header; the key rides in `Page.process.context` and `processPageImage` XORs
+ * the image's bytes with it. Covers need neither and load directly.
  */
 import {
   BridgeBase,
@@ -26,8 +26,8 @@ import {
   type LinkTarget,
   type ListRequest,
   type Page,
-  type PageByteTransform,
-  type PageImageDecodeRequest,
+  type PageImageRequest,
+  type PageImageResult,
   type PagedResults,
   type SearchRequest,
   type SeriesEntry,
@@ -38,7 +38,8 @@ import {
   defineBridge,
   seriesGoneMessage,
 } from "@comical/sdk";
-import { standardGuards } from "comical-bridge-kit";
+import { standardGuards, xorBytes } from "comical-bridge-kit";
+import { hexToBytes } from "./core/bytes";
 import { guardResponse } from "./core/guarded";
 import { ProtoMessage } from "./core/protobuf";
 import { bridgeIcon } from "./core/icon";
@@ -91,21 +92,6 @@ const HEX = /^(?:[0-9a-f]{2})+$/i;
  */
 const PAGE_HOST = "jumpg-assets3.tokyo-cdn.com";
 
-/** Hex → base64, for an XOR key (the transform takes its key as base64). */
-function hexToBase64(hex: string): string {
-  const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
-  const bytes: number[] = [];
-  for (let i = 0; i < hex.length; i += 2) bytes.push(parseInt(hex.slice(i, i + 2), 16));
-  let out = "";
-  for (let i = 0; i < bytes.length; i += 3) {
-    const [a, b, c] = [bytes[i]!, bytes[i + 1], bytes[i + 2]];
-    out += chars[a >> 2]! + chars[((a & 3) << 4) | ((b ?? 0) >> 4)]!;
-    out += b === undefined ? "=" : chars[((b & 15) << 2) | ((c ?? 0) >> 6)]!;
-    out += c === undefined ? "=" : chars[c & 63]!;
-  }
-  return out;
-}
-
 /** A title as the API sends it (`Title`): 1 id, 2 name, 3 author, 4 portrait, 7 language. */
 interface TitleRow {
   id: number;
@@ -128,8 +114,8 @@ class MangaPlusBridge extends BridgeBase {
   readonly info: BridgeInfo = {
     id: "pos5drow.mangaplus",
     name: "MANGA Plus",
-    version: "0.1.5",
-    contractVersion: "2.1.0",
+    version: "0.1.6",
+    contractVersion: "2.2.0",
     languages: ["en", "es", "fr", "id", "pt-BR", "ru", "th", "de", "vi"],
     nsfw: false,
     capabilities: ["lists", "search", "filters", "settings"],
@@ -367,9 +353,11 @@ class MangaPlusBridge extends BridgeBase {
     return token ? { url: url.slice(0, hash), headers: { "Plus-Vw-Token": token } } : { url: url.slice(0, hash) };
   }
 
-  async decodePageImage(req: PageImageDecodeRequest): Promise<PageByteTransform[] | null> {
-    const key = req.context?.["xor"];
-    return key && HEX.test(key) ? [{ kind: "xor", key: hexToBase64(key) }] : null;
+  /** A page as it is read: the served bytes XORed with the key the viewer response gave for it. */
+  async processPageImage(req: PageImageRequest): Promise<PageImageResult | null> {
+    const key = hexToBytes(req.context["xor"] ?? "");
+    if (!req.bytes || !key || key.length === 0) return null;
+    return { bytes: xorBytes(req.bytes, key) };
   }
 
   // ── Links ───────────────────────────────────────────────────────────────────

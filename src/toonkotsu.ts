@@ -11,8 +11,8 @@
  *
  * Page images are AES-CTR encrypted, each with its own key and nonce (URL-safe base64, the counter
  * being the 8-byte nonce followed by zeros). Both ride in `Page.process.context`, and
- * `decodePageImage` hands the host an `aes-ctr` transform. Covers aren't encrypted and load
- * directly. Adult series carry `adult: true`, reported as `contentRating: "adult"`.
+ * `processPageImage` decrypts the image's bytes with them (the kit's `aesCtr`). Covers aren't
+ * encrypted and load directly. Adult series carry `adult: true`, reported as `contentRating: "adult"`.
  *
  * The site sits behind Cloudflare bot management that challenges Node and Bun's TLS fingerprint
  * (curl and the phone network stacks pass), and after some chapters asks for a Turnstile check
@@ -28,8 +28,8 @@ import {
   type LinkTarget,
   type ListRequest,
   type Page,
-  type PageByteTransform,
-  type PageImageDecodeRequest,
+  type PageImageRequest,
+  type PageImageResult,
   type PagedResults,
   type SearchRequest,
   type SeriesEntry,
@@ -41,8 +41,8 @@ import {
   pageFromCursor,
   seriesGoneMessage,
 } from "@comical/sdk";
-import { parseStatus, standardGuards } from "comical-bridge-kit";
-import { base64UrlToBytes, bytesToBase64 } from "./core/bytes";
+import { aesCtr, parseStatus, standardGuards } from "comical-bridge-kit";
+import { base64UrlToBytes } from "./core/bytes";
 import { guardResponse } from "./core/guarded";
 import { hintsForType } from "./cover-hints";
 import { bridgeIcon } from "./core/icon";
@@ -147,8 +147,8 @@ class ToonkotsuBridge extends BridgeBase {
   readonly info: BridgeInfo = {
     id: "pos5drow.toonkotsu",
     name: "Toonkotsu",
-    version: "0.1.6",
-    contractVersion: "2.1.0",
+    version: "0.1.7",
+    contractVersion: "2.2.0",
     languages: ["en"],
     nsfw: false,
     capabilities: ["lists", "search", "filters", "sort", "content-rating"],
@@ -156,7 +156,7 @@ class ToonkotsuBridge extends BridgeBase {
     iconUrl: bridgeIcon("toonkotsu"),
     rateLimit: { maxConcurrent: 2, minIntervalMs: 500 },
     assetRateLimit: { maxConcurrent: 4, minIntervalMs: 100 },
-    // No headers: covers load directly; encrypted pages are routed for decoding.
+    // No headers: covers load directly; encrypted pages are routed here to be decrypted.
     images: { hosts: ["toonkotsu.com"], process: { bytes: true } },
     linkHosts: ["toonkotsu.com"],
   };
@@ -338,13 +338,14 @@ class ToonkotsuBridge extends BridgeBase {
     });
   }
 
-  async decodePageImage(req: PageImageDecodeRequest): Promise<PageByteTransform[] | null> {
-    const key = base64UrlToBytes(req.context?.["k"] ?? "");
-    const nonce = base64UrlToBytes(req.context?.["n"] ?? "");
-    if (!key || !nonce || ![16, 24, 32].includes(key.length) || nonce.length === 0 || nonce.length > 16) return null;
+  /** A page as it is read: the served bytes decrypted with the page's key, counting from its nonce. */
+  async processPageImage(req: PageImageRequest): Promise<PageImageResult | null> {
+    const key = base64UrlToBytes(req.context["k"] ?? "");
+    const nonce = base64UrlToBytes(req.context["n"] ?? "");
+    if (!req.bytes || !key || !nonce || ![16, 24, 32].includes(key.length) || nonce.length === 0 || nonce.length > 16) return null;
     const counter = new Uint8Array(16);
     counter.set(nonce);
-    return [{ kind: "aes-ctr", key: bytesToBase64(key), counter: bytesToBase64(counter) }];
+    return { bytes: aesCtr(req.bytes, key, counter) };
   }
 
   // ── Links ───────────────────────────────────────────────────────────────────

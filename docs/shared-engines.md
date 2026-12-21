@@ -199,30 +199,41 @@ Options for the pixel transforms (tiles and strips):
   `gutter-colors` samples its pixels, and `use-sliced-page` slices it. All of them assume one
   bitmap.
 
-Byte transforms (XOR, AES-CTR) are cheap either way: pure JS in core's image route, declared as
-data by the bridge. No platform API is needed, so no host changes.
+Byte transforms (XOR, AES-CTR) are cheap either way: plain arithmetic on the bytes, in JS. No
+platform API is needed, so no host changes.
 
-### Final design: processed page images (2026-11-15)
+### Final design: processed page images (2026-11-15; one hook since contract 2.2)
 
 A′ was superseded by the shape Aidoku and Kotatsu use: **logic in the bridge, pixels in the
-client**. It's in comical `d79f8fc` (pushed). The app side is on the local `page-scramble` branch in
-the `comical-app-scramble` worktree, not pushed.
+client**. The runtime fetches the image and asks the bridge once; it holds no cipher and knows no
+source's format.
 
-- A bridge marks a page `Page.process` (optional `context`) and declares
-  `images.process: { bytes?, layout? }`.
-- `decodePageImage({ url, headers, context })` returns byte transforms as data (`xor`, `aes-ctr`),
-  which core runs in plain JS. A keystream generated from a seed is just an `xor` key as long as
-  the range it covers.
-- `layoutPageImage({ url, width, height, headers, context })` returns `{ width, height, ops }`
-  with `copy` operations. `@comical/sdk`'s `tileLayout` / `stripLayout` cover grids and strips.
-- The image route serves the decoded bytes plus a `Comical-Page-Layout` header. The app draws
-  the layout once in `resolveAssetSource`. Downloads store the layout, and a downloaded page's
-  file is served with it.
-- Because the hooks see the **response headers**, this covers sources whose order arrives with
+- A bridge marks a page `Page.process` (optional `context`) and declares `images.process`: `{}` to
+  be asked with the image's size and response, `{ bytes: true }` to be handed the image as well.
+- `processPageImage({ url, headers, context, width?, height?, bytes? })` answers
+  `{ bytes?, layout? }`, or null to show the image as it came.
+- **Bytes** are the bridge's own work. `comical-bridge-kit` has the two transforms used so far,
+  `xorBytes` and `aesCtr`, written for engines with no JIT. A keystream generated from a seed is
+  just an XOR key as long as the range it covers.
+- **Layout** is `{ width, height, ops }` with `copy` operations, which the client draws.
+  `@comical/sdk`'s `tileLayout` / `stripLayout` cover grids and strips. `width` and `height` are
+  absent when the image's size couldn't be read, and then there is nothing to lay out.
+- The image route serves the bytes (the bridge's, if it answered with any) plus a
+  `Comical-Page-Layout` header. The app draws the layout once in `resolveAssetSource`. Downloads
+  store the served bytes and the layout, and a downloaded page's file is served with it.
+- Because the hook sees the **response headers**, this covers sources whose order arrives with
   the image (IMG-RESP), as well as byte encryption (IMG-BYTES) and tiles/strips (IMG-TILES).
   All three blocker codes are closed in principle; each still needs its bridge written.
+- A bridge that implements the hook declares `contractVersion: "2.2.0"`. An app from before the hook
+  asked through two (`decodePageImage` for byte transforms it ran itself, `layoutPageImage` for the
+  layout) and can't load one written for this. It lists such a bridge as needing a newer app and
+  keeps the version it has.
+- Cost of the bytes path, measured under Bun with its JIT off as a stand-in for the phone engines:
+  about 15 ms to XOR 512 KB and 90 ms to AES-CTR it. On a phone the bytes also cross the call
+  channel as base64, about 20–30 ms each way for the same size. Not yet timed on a device.
 - Known gaps: hub-served downloads aren't marked (the hub only knows page counts), the remote
-  index learns `processed` at hydration only, and none of it has run on a device yet.
+  index learns `processed` at hydration only, and these bridges haven't run on a device since the
+  move to one hook.
 
 ## Decisions
 

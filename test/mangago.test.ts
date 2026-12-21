@@ -145,12 +145,16 @@ describe("details, chapters, pages", () => {
     expect(pages[0]!.process?.context).toEqual({ order: SCRIPT.orders[0]![1], cols: "9" });
     expect(pages[1]!.process).toBeUndefined();
 
-    const layout = await bridge.layoutPageImage!({ url: scrambled, width: 905, height: 1300, headers: {}, context: pages[0]!.process!.context! });
+    const out = await bridge.processPageImage!({ url: scrambled, width: 905, height: 1300, headers: {}, context: pages[0]!.process!.context! });
+    expect(out!.bytes).toBeUndefined();
+    const layout = out!.layout;
     // 81 tiles of 100×144, plus the right and bottom remainders copied through.
     expect(layout!.ops).toHaveLength(83);
     const first = Number(SCRIPT.orders[0]![1].split("a")[0] || "0");
     expect(layout!.ops).toContainEqual({ op: "copy", src: { x: 0, y: 0, w: 100, h: 144 }, dst: { x: (first % 9) * 100, y: Math.floor(first / 9) * 144, w: 100, h: 144 } });
-    expect(await bridge.layoutPageImage!({ url: scrambled, width: 900, height: 900, headers: {}, context: { order: "1a1", cols: "9" } })).toBeNull();
+    expect(await bridge.processPageImage!({ url: scrambled, width: 900, height: 900, headers: {}, context: { order: "1a1", cols: "9" } })).toBeNull();
+    // An image whose size couldn't be read has nothing to lay out.
+    expect(await bridge.processPageImage!({ url: scrambled, headers: {}, context: pages[0]!.process!.context! })).toBeNull();
   });
 });
 

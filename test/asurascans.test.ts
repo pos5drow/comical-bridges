@@ -137,15 +137,18 @@ describe("chapters and pages", () => {
     const bridge = asura(host(() => tiled).caps);
     const [page] = await bridge.getChapterPages!("s", "1");
     expect(page!.process).toEqual({ context: { tiles: "[1,2,3,0]", cols: "2", rows: "2" } });
-    const layout = await bridge.layoutPageImage!({ url: page!.imageUrl, headers: {}, context: page!.process!.context!, width: 100, height: 60 });
+    const out = await bridge.processPageImage!({ url: page!.imageUrl, headers: {}, context: page!.process!.context!, width: 100, height: 60 });
+    expect(out!.bytes).toBeUndefined();
     // tiles[src] = dst: source 0 → dst 1, 1 → 2, 2 → 3, 3 → 0. So dst 0 takes source 3.
-    expect(layout!.ops.map((o) => [o.src.x, o.src.y, o.dst.x, o.dst.y])).toEqual([
+    expect(out!.layout!.ops.map((o) => [o.src.x, o.src.y, o.dst.x, o.dst.y])).toEqual([
       [50, 30, 0, 0],
       [0, 0, 50, 0],
       [50, 0, 0, 30],
       [0, 30, 50, 30],
     ]);
-    expect(await bridge.layoutPageImage!({ url: "u", headers: {}, context: { tiles: "nope", cols: "2", rows: "2" }, width: 10, height: 10 })).toBeNull();
+    expect(await bridge.processPageImage!({ url: "u", headers: {}, context: { tiles: "nope", cols: "2", rows: "2" }, width: 10, height: 10 })).toBeNull();
+    // An image whose size couldn't be read has nothing to lay out.
+    expect(await bridge.processPageImage!({ url: "u", headers: {}, context: page!.process!.context! })).toBeNull();
   });
 
   test("no pages means a locked chapter, said plainly", async () => {

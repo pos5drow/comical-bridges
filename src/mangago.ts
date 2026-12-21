@@ -13,7 +13,7 @@
  * may hold only a batch of the chapter's pages, the rest blank; the other batches are on the
  * reader's later pages (`input#curl`, `pg-{page}`). Some images (`cspiclink`) are scrambled into a
  * grid of tiles; `chapter.js` holds the tile orders, keyed by part of the image URL, which ride in
- * `Page.process.context` for `layoutPageImage`. All of `chapter.js` is read as data; none of it runs.
+ * `Page.process.context` for `processPageImage`. All of `chapter.js` is read as data; none of it runs.
  */
 import {
   BridgeBase,
@@ -26,8 +26,8 @@ import {
   type LinkTarget,
   type ListRequest,
   type Page,
-  type PageImageLayout,
-  type PageImageLayoutRequest,
+  type PageImageRequest,
+  type PageImageResult,
   type PagedResults,
   type SearchRequest,
   type SeriesEntry,
@@ -168,8 +168,8 @@ class MangagoBridge extends BridgeBase {
   readonly info: BridgeInfo = {
     id: "pos5drow.mangago",
     name: "Mangago",
-    version: "0.1.6",
-    contractVersion: "2.1.0",
+    version: "0.1.7",
+    contractVersion: "2.2.0",
     languages: ["en"],
     nsfw: false,
     capabilities: ["lists", "search", "filters", "sort", "settings", "content-rating"],
@@ -177,7 +177,7 @@ class MangagoBridge extends BridgeBase {
     rateLimit: { maxConcurrent: 1, minIntervalMs: 1000 },
     assetRateLimit: { maxConcurrent: 4, minIntervalMs: 100 },
     // No headers: covers and plain pages load directly; scrambled pages are routed for their layout.
-    images: { hosts: ["mangapicgallery.com"], process: { layout: true } },
+    images: { hosts: ["mangapicgallery.com"], process: {} },
     linkHosts: ["mangago.me"],
   };
 
@@ -433,9 +433,10 @@ class MangagoBridge extends BridgeBase {
   }
 
   /** A scrambled image: source tile i belongs at tile `order[i]` (the site's `a`-separated list). */
-  async layoutPageImage(req: PageImageLayoutRequest): Promise<PageImageLayout | null> {
-    const cols = Number(req.context?.["cols"]);
-    const parts = (req.context?.["order"] ?? "").split("a");
+  async processPageImage(req: PageImageRequest): Promise<PageImageResult | null> {
+    const cols = Number(req.context["cols"]);
+    const parts = (req.context["order"] ?? "").split("a");
+    if (!req.width || !req.height) return null;
     if (!Number.isInteger(cols) || cols < 1 || cols > 16 || parts.length < cols * cols) return null;
     const order = new Array<number>(cols * cols);
     for (let i = 0; i < cols * cols; i++) {
@@ -444,7 +445,7 @@ class MangagoBridge extends BridgeBase {
       order[dst] = i;
     }
     try {
-      return tileLayout(req.width, req.height, cols, cols, order);
+      return { layout: tileLayout(req.width, req.height, cols, cols, order) };
     } catch {
       return null;
     }

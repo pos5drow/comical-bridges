@@ -1,6 +1,6 @@
 /**
- * Byte and base64 helpers for byte transforms (`PageByteTransform` keys are standard base64).
- * The SDK has `base64ToBytes`; these cover the other direction and URL-safe input.
+ * Byte helpers for bridges that work on bytes themselves: hex and URL-safe base64 in, base64 and
+ * UTF-8 text out. The SDK has standard base64 both ways.
  */
 
 const CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
@@ -35,6 +35,14 @@ export function base64UrlToBytes(text: string): Uint8Array | undefined {
     }
   }
   return Uint8Array.from(out);
+}
+
+/** Hex as bytes; undefined when it isn't a whole number of hex pairs. */
+export function hexToBytes(hex: string): Uint8Array | undefined {
+  if (hex.length % 2 !== 0 || !/^[0-9a-fA-F]*$/.test(hex)) return undefined;
+  const out = new Uint8Array(hex.length / 2);
+  for (let i = 0; i < out.length; i++) out[i] = parseInt(hex.slice(2 * i, 2 * i + 2), 16);
+  return out;
 }
 
 const utf8 = new TextDecoder();

@@ -2,7 +2,7 @@
  * MANGA Plus against protobuf responses captured from its API (Nov 2026, repeated lists trimmed):
  * rankings and updates in the chosen language, search over the catalogue or the genre view, details,
  * the readable chapters, and pages whose view token rides the URL to the interceptor and whose XOR
- * key rides the process context to the decoder.
+ * key rides the process context to the page image hook.
  */
 import { describe, expect, test } from "bun:test";
 import { readFileSync } from "node:fs";
@@ -114,11 +114,18 @@ describe("details, chapters, pages", () => {
     });
     expect(mangaplus(caps).info.images?.intercept).toEqual(["jumpg-assets3.tokyo-cdn.com"]);
 
-    const transforms = await bridge.decodePageImage!({ url: pages[0]!.imageUrl, headers: {}, context: pages[0]!.process!.context! });
-    expect(transforms).toHaveLength(1);
-    const key = Buffer.from((transforms![0] as { key: string }).key, "base64").toString("hex");
-    expect(key).toBe(pages[0]!.process!.context!["xor"] as string);
-    expect(await bridge.decodePageImage!({ url: "x", headers: {}, context: {} })).toBeNull();
+    // A page is served XORed with its key, repeated; the hook hands back the image.
+    const context = pages[0]!.process!.context!;
+    const key = Buffer.from(context["xor"]!, "hex");
+    const image = Uint8Array.from({ length: 300 }, (_, i) => (i * 7 + 3) & 0xff);
+    const served = image.map((b, i) => b ^ key[i % key.length]!);
+    const out = await bridge.processPageImage!({ url: pages[0]!.imageUrl, headers: {}, context, bytes: served });
+    expect(Array.from(out!.bytes!)).toEqual(Array.from(image));
+    expect(out!.layout).toBeUndefined();
+    // No key, a key that isn't hex, or no bytes: the page is shown as it came.
+    expect(await bridge.processPageImage!({ url: "x", headers: {}, context: {}, bytes: served })).toBeNull();
+    expect(await bridge.processPageImage!({ url: "x", headers: {}, context: { xor: "zz" }, bytes: served })).toBeNull();
+    expect(await bridge.processPageImage!({ url: "x", headers: {}, context })).toBeNull();
   });
 
   test("an expired chapter is gone, in the site's terms", async () => {

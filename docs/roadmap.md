@@ -230,7 +230,7 @@ Everything on the list is shipped, blocked or skipped. What's left, biggest firs
 - **MANGA Plus (2026-11-15):** the API answers protobuf only (no JSON variant), so the bridge
   reads it with a small schema-less wire reader (`src/core/protobuf.ts`) over `responseType:
   "base64"`. The first bridge whose public pages need processing: each page is XOR'd with its own
-  key (in `Page.process.context`, turned into an `xor` transform by `decodePageImage`) and needs the
+  key (in `Page.process.context`, which `processPageImage` XORs the image's bytes with) and needs the
   chapter's view token as a header, which rides the URL fragment to `interceptImageRequest`. Only
   the page host (`jumpg-assets3`) is intercepted so covers load directly; a page on any other host
   makes `getChapterPages` throw, so a CDN move shows up in the nightly audit. Verified end to end

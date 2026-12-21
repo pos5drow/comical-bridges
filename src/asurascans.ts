@@ -25,8 +25,8 @@ import {
   type LinkTarget,
   type ListRequest,
   type Page,
-  type PageImageLayout,
-  type PageImageLayoutRequest,
+  type PageImageRequest,
+  type PageImageResult,
   type PagedResults,
   type RelatedSeriesGroup,
   type SearchRequest,
@@ -159,8 +159,8 @@ class AsuraScansBridge extends BridgeBase {
   readonly info: BridgeInfo = {
     id: "pos5drow.asurascans",
     name: "Asura Scans",
-    version: "0.1.5",
-    contractVersion: "2.1.0",
+    version: "0.1.6",
+    contractVersion: "2.2.0",
     languages: ["en"],
     nsfw: false,
     capabilities: ["lists", "search", "filters", "sort", "related-series"],
@@ -169,7 +169,8 @@ class AsuraScansBridge extends BridgeBase {
     // The site's own client paces API calls to about one a second.
     rateLimit: { maxConcurrent: 1, minIntervalMs: 1000 },
     assetRateLimit: { maxConcurrent: 4, minIntervalMs: 100 },
-    images: { hosts: ["asurascans.com"], process: { layout: true } },
+    // Processing without bytes: a tiled page needs only its size to be laid out.
+    images: { hosts: ["asurascans.com"], process: {} },
     linkHosts: ["asurascans.com"],
     coverForm: "scroll",
     readingDirection: "vertical",
@@ -344,12 +345,12 @@ class AsuraScansBridge extends BridgeBase {
   }
 
   /** A tiled page put back: `tiles[i]` is where source tile `i` goes, the inverse of `tileLayout`'s order. */
-  async layoutPageImage(req: PageImageLayoutRequest): Promise<PageImageLayout | null> {
+  async processPageImage(req: PageImageRequest): Promise<PageImageResult | null> {
     const grid = gridFrom(req.context);
-    if (!grid) return null;
+    if (!grid || !req.width || !req.height) return null;
     const order = new Array<number>(grid.tiles.length);
     grid.tiles.forEach((dst, src) => (order[dst] = src));
-    return tileLayout(req.width, req.height, grid.cols, grid.rows, order);
+    return { layout: tileLayout(req.width, req.height, grid.cols, grid.rows, order) };
   }
 
   // ── Links ───────────────────────────────────────────────────────────────────

@@ -141,8 +141,8 @@ shows ⚠ even for a hard failure.
 | ✓ | `sort.options` | sort | getSortOptions returned 5 option(s) |
 | ✓ | `sort.effect` | sort | sort "popular" reorders results (asc ≠ desc) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
-| ✓ | `read.chapters` | core | got 354 ordered, uniquely-identified chapter(s) |
-| ✓ | `read.pages` | core | got 24 page(s) |
+| ✓ | `read.chapters` | core | got 355 ordered, uniquely-identified chapter(s) |
+| ✓ | `read.pages` | core | got 21 page(s) |
 
 ## `olympus` — ⚠ (4✓ 5⚠ 0✗)
 
@@ -160,27 +160,26 @@ shows ⚠ even for a hard failure.
 | ✓ | `sort.options` | sort | getSortOptions returned 1 option(s) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
 
-## `manhwaweb` — ✗ (13✓ 1⚠ 1✗)
+## `manhwaweb` — ✗ (13✓ 0⚠ 1✗)
 
-**4/5 capabilities** · cover 120 KB (710×1032) · sampled 8 · failed 0 · bytes min 47 KB / avg 120 KB / median 108 KB / max 247 KB · dims avg 710×1032 (max 1024×1465) · aspect avg 0.69
+**4/5 capabilities** · cover 200 KB (908×1316) · sampled 8 · failed 0 · bytes min 47 KB / avg 200 KB / median 179 KB / max 434 KB · dims avg 908×1316 (max 1796×2560) · aspect avg 0.69
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
 | ✗ | `read.threw` | core | read path threw: getChapterPages threw: Error: [series-gone] removed from the source |
-| ⚠ | `read.details.author` | core | series details have no author |
 | ✓ | `info.capabilities` | core | declares 5 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 3 list(s) |
 | ✓ | `lists.items` | lists | list "new" returned 8 item(s) |
 | ✓ | `lists.idStability` | lists | list item ids are stable across calls |
 | ✓ | `lists.cursor` | lists | single page (no nextCursor) |
 | ✓ | `search.items` | search | search returned 30 item(s) |
-| ✓ | `search.cursor` | search | nextCursor advanced to 7 further item(s) |
+| ✓ | `search.cursor` | search | nextCursor advanced to 8 further item(s) |
 | ✓ | `filters.descriptors` | filters | getFilters returned 5 filter(s) |
-| ✓ | `filters.effect` | filters | filter "tipo" changed results (30→18) |
+| ✓ | `filters.effect` | filters | filter "tipo" changed results (30→19) |
 | ✓ | `sort.options` | sort | getSortOptions returned 3 option(s) |
 | ✓ | `sort.effect` | sort | sort "creacion" reorders results (asc ≠ desc) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
-| ✓ | `read.chapters` | core | got 30 ordered, uniquely-identified chapter(s) |
+| ✓ | `read.chapters` | core | got 1 ordered, uniquely-identified chapter(s) |
 
 ## `mangak` — ✓ (13✓ 0⚠ 0✗ 1⊘)
 
@@ -244,18 +243,17 @@ shows ⚠ even for a hard failure.
 | ✓ | `sort.options` | sort | getSortOptions returned 4 option(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
-## `roliascan` — ⚠ (12✓ 1⚠ 0✗)
+## `roliascan` — ✓ (14✓ 0⚠ 0✗)
 
-**4/4 capabilities** · cover 652 KB (1027×1430) · sampled 8 · failed 0 · bytes min 103 KB / avg 652 KB / median 231 KB / max 2262 KB · dims avg 1027×1430 (max 2544×3392) · aspect avg 0.71
+**4/4 capabilities** · cover 154 KB (624×900) · sampled 8 · failed 0 · bytes min 45 KB / avg 154 KB / median 128 KB / max 395 KB · dims avg 624×900 (max 840×1120) · aspect avg 0.69
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
-| ⚠ | `read.chapters.empty` | core | series has no chapters |
 | ✓ | `info.capabilities` | core | declares 4 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 2 list(s) |
 | ✓ | `lists.items` | lists | list "latest" returned 120 item(s) |
 | ✓ | `lists.idStability` | lists | list item ids are stable across calls |
-| ✓ | `lists.cursor` | lists | nextCursor advanced to 118 further item(s) |
+| ✓ | `lists.cursor` | lists | nextCursor advanced to 119 further item(s) |
 | ✓ | `search.items` | search | search returned 25 item(s) |
 | ✓ | `search.cursor` | search | single page (no nextCursor) |
 | ✓ | `filters.descriptors` | filters | getFilters returned 3 filter(s) |
@@ -263,6 +261,8 @@ shows ⚠ even for a hard failure.
 | ✓ | `sort.options` | sort | getSortOptions returned 4 option(s) |
 | ✓ | `sort.effect` | sort | sort "popular" reorders results (asc ≠ desc) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
+| ✓ | `read.chapters` | core | got 5 ordered, uniquely-identified chapter(s) |
+| ✓ | `read.pages` | core | got 7 page(s) |
 
 ## `kingofshojo` — ⚠ (13✓ 1⚠ 0✗ 1⊘)
 
@@ -316,7 +316,7 @@ shows ⚠ even for a hard failure.
 | ✓ | `sort.options` | sort | getSortOptions returned 4 option(s) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
 
-## `dynasty` — ⚠ (12✓ 2⚠ 0✗)
+## `dynasty` — ⚠ (12✓ 5⚠ 0✗)
 
 **3/3 capabilities** · cover — · sampled 0 · failed 0 · bytes min 0 KB / avg 0 KB / median 0 KB / max 0 KB
 
@@ -324,28 +324,31 @@ shows ⚠ even for a hard failure.
 |:--:|---|---|---|
 | ⚠ | `lists.item.thumbnail` | lists | lists items have no thumbnailUrl |
 | ⚠ | `search.item.thumbnail` | search | search items have no thumbnailUrl |
+| ⚠ | `read.details.author` | core | series details have no author |
+| ⚠ | `read.details.description` | core | series details have no description |
+| ⚠ | `read.details.genres` | core | series details have no genre tag group (kind: "genre") |
 | ✓ | `info.capabilities` | core | declares 3 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 1 list(s) |
 | ✓ | `lists.items` | lists | list "latest" returned 21 item(s) |
 | ✓ | `lists.idStability` | lists | list item ids are stable across calls |
-| ✓ | `lists.cursor` | lists | nextCursor advanced to 9 further item(s) |
+| ✓ | `lists.cursor` | lists | nextCursor advanced to 12 further item(s) |
 | ✓ | `search.items` | search | search returned 5 item(s) |
 | ✓ | `search.cursor` | search | single page (no nextCursor) |
 | ✓ | `filters.descriptors` | filters | getFilters returned 1 filter(s) |
 | ✓ | `filters.effect` | filters | filter "classes" changed results (5→4) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
-| ✓ | `read.chapters` | core | got 21 ordered, uniquely-identified chapter(s) |
-| ✓ | `read.pages` | core | got 25 page(s) |
+| ✓ | `read.chapters` | core | got 25 ordered, uniquely-identified chapter(s) |
+| ✓ | `read.pages` | core | got 7 page(s) |
 
 ## `webtoons` — ✓ (13✓ 0⚠ 0✗)
 
-**4/5 capabilities** · cover 139 KB (480×623) · sampled 8 · failed 0 · bytes min 78 KB / avg 139 KB / median 89 KB / max 497 KB · dims avg 480×623 (max 480×623) · aspect avg 0.77
+**4/5 capabilities** · cover 88 KB (480×623) · sampled 8 · failed 0 · bytes min 74 KB / avg 88 KB / median 87 KB / max 109 KB · dims avg 480×623 (max 480×623) · aspect avg 0.77
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
 | ✓ | `info.capabilities` | core | declares 5 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 5 list(s) |
-| ✓ | `lists.items` | lists | list "updated" returned 169 item(s) |
+| ✓ | `lists.items` | lists | list "updated" returned 159 item(s) |
 | ✓ | `lists.idStability` | lists | list item ids are stable across calls |
 | ✓ | `lists.cursor` | lists | single page (no nextCursor) |
 | ✓ | `search.items` | search | search returned 18 item(s) |
@@ -354,8 +357,8 @@ shows ⚠ even for a hard failure.
 | ✓ | `filters.effect` | filters | filter "kind" changed results (18→6) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
-| ✓ | `read.chapters` | core | got 5 ordered, uniquely-identified chapter(s) |
-| ✓ | `read.pages` | core | got 54 page(s) |
+| ✓ | `read.chapters` | core | got 111 ordered, uniquely-identified chapter(s) |
+| ✓ | `read.pages` | core | got 122 page(s) |
 
 ## `zonatmo` — ⚠ (4✓ 5⚠ 0✗)
 
@@ -429,19 +432,20 @@ shows ⚠ even for a hard failure.
 | ✓ | `sort.options` | sort | getSortOptions returned 5 option(s) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
 
-## `mangadot` — ✓ (15✓ 0⚠ 0✗)
+## `mangadot` — ⚠ (15✓ 1⚠ 0✗)
 
-**5/6 capabilities** · cover 226 KB (1157×1656) · sampled 8 · failed 0 · bytes min 16 KB / avg 226 KB / median 199 KB / max 630 KB · dims avg 1157×1656 (max 2701×3840) · aspect avg 0.70
+**5/6 capabilities** · cover 176 KB (649×915) · sampled 8 · failed 0 · bytes min 17 KB / avg 176 KB / median 80 KB / max 650 KB · dims avg 649×915 (max 1431×2047) · aspect avg 0.71
 
 > Cloudflare check needs a browser
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
+| ⚠ | `read.details.author` | core | series details have no author |
 | ✓ | `info.capabilities` | core | declares 6 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 3 list(s) |
-| ✓ | `lists.items` | lists | list "latest" returned 46 item(s) |
+| ✓ | `lists.items` | lists | list "latest" returned 55 item(s) |
 | ✓ | `lists.idStability` | lists | list item ids are stable across calls |
-| ✓ | `lists.cursor` | lists | nextCursor advanced to 45 further item(s) |
+| ✓ | `lists.cursor` | lists | nextCursor advanced to 55 further item(s) |
 | ✓ | `search.items` | search | search returned 55 item(s) |
 | ✓ | `search.cursor` | search | nextCursor advanced to 56 further item(s) |
 | ✓ | `filters.descriptors` | filters | getFilters returned 11 filter(s) |
@@ -450,8 +454,8 @@ shows ⚠ even for a hard failure.
 | ✓ | `sort.effect` | sort | sort "latest" reorders results (asc ≠ desc) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
-| ✓ | `read.chapters` | core | got 43 ordered, uniquely-identified chapter(s) |
-| ✓ | `read.pages` | core | got 29 page(s) |
+| ✓ | `read.chapters` | core | got 78 ordered, uniquely-identified chapter(s) |
+| ✓ | `read.pages` | core | got 8 page(s) |
 
 ## `lectorxd` — ⚠ (10✓ 3⚠ 0✗ 1⊘)
 
@@ -463,7 +467,7 @@ shows ⚠ even for a hard failure.
 |:--:|---|---|---|
 | ⚠ | `lists.item.thumbnail` | lists | lists items have no thumbnailUrl |
 | ⚠ | `search.item.thumbnail` | search | search items have no thumbnailUrl |
-| ⚠ | `read.threw` | core | read path threw: getSeriesDetails threw: [challenge:https%3A%2F%2Flectorxd.com%2Fmanhwa%2Fcriar-un-murci-lago\|Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F130.0%20Safari%2F537.36] the site wants to check this is a person |
+| ⚠ | `read.threw` | core | read path threw: getSeriesDetails threw: [challenge:https%3A%2F%2Flectorxd.com%2Fmanhwa%2Fyo-solo-rompo-el-limite-de-nivel-de-equipo-el-ascenso-de-los-mas-debiles\|Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F130.0%20Safari%2F537.36] the site wants to check this is a person |
 | ⊘ | `sort.effect` | sort | asc/desc on "recent" produced identical order |
 | ✓ | `info.capabilities` | core | declares 4 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 3 list(s) |
@@ -478,7 +482,7 @@ shows ⚠ even for a hard failure.
 
 ## `mangaplus` — ✓ (13✓ 0⚠ 0✗)
 
-**4/4 capabilities** · cover 32 KB (352×528) · sampled 8 · failed 0 · bytes min 22 KB / avg 32 KB / median 30 KB / max 51 KB · dims avg 352×528 (max 352×528) · aspect avg 0.67
+**4/4 capabilities** · cover 26 KB (352×528) · sampled 8 · failed 0 · bytes min 19 KB / avg 26 KB / median 24 KB / max 38 KB · dims avg 352×528 (max 352×528) · aspect avg 0.67
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
@@ -493,8 +497,8 @@ shows ⚠ even for a hard failure.
 | ✓ | `filters.effect` | filters | filter "type" changed results (1→0) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 3 descriptor(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
-| ✓ | `read.chapters` | core | got 10 ordered, uniquely-identified chapter(s) |
-| ✓ | `read.pages` | core | got 24 page(s) |
+| ✓ | `read.chapters` | core | got 4 ordered, uniquely-identified chapter(s) |
+| ✓ | `read.pages` | core | got 27 page(s) |
 
 ## `toonkotsu` — ⚠ (4✓ 5⚠ 0✗)
 
@@ -564,4 +568,4 @@ shows ⚠ even for a hard failure.
 | ✓ | `read.chapters` | core | got 674 ordered, uniquely-identified chapter(s) |
 | ✓ | `read.pages` | core | got 1 page(s) |
 
-_Updated 2027-01-01 by the nightly live audit ([`audit.ts`](audit.ts))._
+_Updated 2027-01-02 by the nightly live audit ([`audit.ts`](audit.ts))._
